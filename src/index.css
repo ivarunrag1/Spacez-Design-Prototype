@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: #2C2C2C;
+  color: #4B4E4B;
+  font-family: 'Lexend Deca', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+button { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid #C16B3E; outline-offset: 2px; }
+
+@keyframes up { from { transform: translateY(24px); opacity: 0 } to { transform: none; opacity: 1 } }
+@keyframes fade { from { opacity: 0 } to { opacity: 1 } }
+.animate-up { animation: up .24s ease-out both; }
+.animate-fade { animation: fade .2s ease-out both; }
+@media (prefers-reduced-motion: reduce) { .animate-up, .animate-fade { animation: none; } }
